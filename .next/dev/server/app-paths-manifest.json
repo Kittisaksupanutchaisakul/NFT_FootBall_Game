@@ -1,0 +1,7 @@
+{
+  "/api/player/route": "app/api/player/route.js",
+  "/api/random-player/route": "app/api/random-player/route.js",
+  "/marketplace/page": "app/marketplace/page.js",
+  "/page": "app/page.js",
+  "/team/page": "app/team/page.js"
+}
